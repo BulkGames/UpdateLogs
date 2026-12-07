@@ -1,6 +1,7 @@
 # Fixes & QoL
 Version: 1.1
 Date: 8 December 2026
+Image: 135170832852989
 
 ## Additions
 - Quests
