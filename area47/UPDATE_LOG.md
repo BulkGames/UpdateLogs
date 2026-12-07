@@ -1,1 +1,121 @@
+# Fixes & QoL
+Version: 1.1
+Date: 8 December 2026
 
+## Additions
+- Quests
+  - Quests are rebuilt for each department, with over 60 new quests
+  - Swap a single quest for 3 Merits
+  - Your quests come back when you switch back to a team
+- Progression
+  - Earn XP every minute while on duty
+  - Earn 1 Merit for every Level you gain
+  - Recontaining SCP-049, SCP-457, SCP-966, SCP-1048 or SCP-1762 pays 500 Credits
+- Loadouts
+  - Security can unlock the Riot Shield at Sergeant without the pass
+  - Alpha-1 unlocks the Shock Shield at Senior Operative
+- Playable SCPs
+  - SCP-1762 has a Trick button that does a loop, roll or swoop, or a chase with the dragon flock while flying
+  - SCP-1762's Paper ability cycles through paper colours
+  - SCP-049 tells you why an ability didn't work
+- The DJ's music plays when you're near them and turns the soundtrack down, and you can turn it off in Settings
+- Research leaderboard titles have descriptions in the Locker
+- The Shop shows when there are more passes to scroll to
+- Minigames tell you why they didn't count
+
+## Changes
+- Progression
+  - Level is shown as Rank now
+  - Medical and E&L unlock at Level 2, MTF at Level 4 and Xi-13 at Level 10
+  - Team ranks are spaced out again and the first promotions come quicker, but nobody loses a rank
+  - Your Level boosts team XP by 2% every 5 Levels, up to 35%
+  - Recontains, repairs, minigames, door welds and growth surgeries only pay a set number of times an hour
+  - Hourly pay limits carry over when you switch servers
+  - Mopping pays for up to 40 spots an hour
+  - SCP-9993's curse reward pays once every 30 minutes
+  - Deep Sea dives pay 1,000 Credits
+  - Credit packs give 5,000, 12,000, 20,000, 55,000 and 100,000 Credits
+- Quests
+  - Time quests only count time spent on the team they were given for
+  - Progress always shows 10 blocks
+- Tutorial
+  - New Authorize and Draw steps for Security and Class-D
+  - Buying from Larry takes a single press
+  - The full team list opens once you finish the tutorial
+- SCP-822
+  - Curing the neurotoxin gives 60 seconds of immunity
+  - Infected players drop fewer peyote, and only 12 can be out at once
+  - Its sacs take 2 minutes to regrow instead of 1
+- Playable SCPs
+  - SCP-049 can Touch anyone who shot it from anywhere on site if they stay within 60 studs
+  - SCP actor name tags show the player's user ID
+- Mobile
+  - Camera turns ignore your walking thumb, and the aim button drags the view
+  - Back button next to the Locker tabs to leave the Bench
+  - Shorter team names in the player list
+  - Clearer radio transmit icon
+  - Site alarm banner sits top left next to your ID card
+- Switching teams takes 10 seconds instead of 60
+- Only MTF from Task Force Officer up can raise site alarms
+- Administrator, Site Director, Secretary and O5 office doors only open for that role
+- Deep Sea is open to Class-D and Security only
+- Characters keep heads made by Roblox instead of switching to the default head
+- A CDCZ lockdown cancels Class-D test calls and blocks new ones
+- SiD candidates can open the Site Director office
+- ISD and IA name tags show the user ID after [REDACTED]
+- Name tag titles show in the team's colour while Light name tags is on
+- Drawing a gun keeps the radio open and moves the ammo panel above it
+- Text you type in clipboards, terminals and reports goes through the chat filter
+- Clipboard notes are limited to 1,000 characters
+- Shorter breaks between soundtrack songs
+- Reworded a lot of menu and notice text
+- The site alarm banner fits its text
+- Menus load before the rest of the game when you join
+- Sounds use less memory
+
+## Fixes
+- SCPs
+  - Fixed SCP-049 getting stuck in chairs
+  - Fixed SCP-096 getting stuck inside walls
+  - Fixed SCP-822 prompts working through walls
+  - Fixed the Barterer's song stripes showing in other zones
+  - Fixed the Barterer hatch door blocking players while open
+  - Fixed SCP-1762 actors having no name tag
+  - Fixed missing health bars on some SCP actors
+  - Fixed check-ups and sickness targeting SCP actors
+  - Fixed tools not working after playing as an SCP
+- Doors
+  - Fixed locked doors opening when site power fails
+  - Fixed cell doors left open by a power cut staying open during a lockdown
+  - Fixed the Alpha Warhead site reset not repairing every broken door
+  - Fixed TA office doors not opening for players who can claim TA
+  - Fixed Administrator visitors getting stuck at the TA office doors
+- Mobile
+  - Fixed auto-fire shooting at friendly targets
+  - Fixed the radio covering the screen when not held
+  - Fixed not being able to scroll gun customization
+  - Fixed the player list showing up empty and covering the touch buttons
+  - Fixed the daily reward and touch buttons sitting too low
+- Tutorial
+  - Fixed the steps card disappearing after using the Shop
+  - Fixed the crew floating above the floor
+  - Fixed a scroll bar showing on the first join menu
+- Fixed spawning on the roof when your spawn was blocked
+- Fixed getting stuck in shift lock after locking the camera while aiming
+- Fixed your character turning when aiming from a seat
+- Fixed being able to sit through walls
+- Fixed a repaired turbine not spinning back up
+- Fixed waypoints drifting with a gun out
+- Fixed the shield animation playing after the shield broke
+- Fixed shields showing only part of their model in the Locker and Merchant
+- Fixed the keycard lanyard falling off with blocky avatars
+- Fixed the warhead camera breaking when opening the menu
+- Fixed authorized Class-D getting a terminate tag after switching to Security
+- Fixed Class-D getting a terminate tag when unauthorized inside the CDCZ
+- Fixed the Secretary having lower than L4 clearance
+- Fixed the Riot Control task not saying how to deal with armed Class-D
+- Fixed controller selection landing on buttons you can't press
+- Fixed missing spaces in the firearm and shield disabled messages
+
+## Removals
+- Removed a test vest that showed up for every team
