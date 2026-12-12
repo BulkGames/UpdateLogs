@@ -1,3 +1,145 @@
+# Arrests & Fixes
+
+Version: 4.1b
+Date: 12 December 2026
+Image: 86614317491117
+
+## Additions
+- More purchasable options
+  - The AS VAL, RPK-74 and M249 SAW at Larry, the MCX Virtus at Karry and the AK-103 at Gary can be bought with Robux, and last until you die
+  - Unlock uniform pieces in the Locker with Robux before you reach their rank
+- Reroll your Health Record at Favian for 10 Merits or 25 Robux, and see the odds of every result first
+- Arrests
+  - Limited Taser, a short range Taser that comes with Detain for AD, IA, ISD and Alpha-1, and with the O5, Site Director, Administrator and Secretary kits
+  - The Security tutorial has a step where you tase the Class-D before arresting them
+- Badges
+  - Play as SCP badge and achievement for taking a turn as an SCP
+  - Detonated Warheads badge and achievement for hacking warhead control or voting for the launch
+- ISD and IA O5s and Site Directors can watch CCTV from a Terminal
+- Upsilon-9 can open SCP-457's and SCP-966's containment doors from the inside
+- The CI ship has a radio relay in its hangar, and explosions can't break it
+- Garry, Milly and Harry have dialogue about their teams
+- SCP-1762 actor shows Soaked and the drying time on its SCP card
+- Click the Inventory key hint to open your inventory
+
+## Changes
+- Arrests
+  - Arresting is a 1 second hold on a Class-D with the Terminate mark instead of a click
+  - You have to tase them first and be within 10 studs
+  - Detain unlocks at Special Agent-in-Charge for IA and Enforcement Officer for ISD
+  - Getting arrested ends your Barry contract
+- Teams
+  - Team limits grow with the server: CI 25%, MTF 20%, E&L and Medical 12%, and AD, IA, ISD and GOC 10%
+  - Security no longer has a team limit
+  - The L4 and L5 Keycard passes give that clearance on every team except Class-D
+  - Desert Eagle pass owners can pick it as their Administrative Department secondary
+  - The Deploy menu shows when there's no Upsilon-9 on site
+  - Security and MTF can open both Control Room doors
+  - Larry serves Chaos Insurgency as well as Class-D
+  - Gary runs the CI ship's shop
+- CCTV
+  - Control Room CCTV can report any player, but only Chaos Insurgents and marked or flagged players pay
+  - Reports that don't pay have a 30 second cooldown
+  - A disguised Class-D doesn't show as hostile on CCTV, even with the Terminate mark
+- Explosives
+  - Sticky Bomb blasts stop at walls and closed doors
+  - Holding a Sticky Bomb gives a Class-D the Terminate mark like holding a gun
+  - Only Class-D and Chaos Insurgency explosives can break Energy Plant targets and radio relays
+- Disguise Kit
+  - The kit is only used up once the disguise works, so you keep it if it fails
+  - You can only wear one disguise at a time
+- Playable SCPs
+  - SCPs can't use paying prompts, CCTV or the water cannon
+  - Dying as an SCP ends your turn
+  - SCP-1762 dries in 15 seconds instead of 90, and dries while the flock sleeps
+  - SCP-1762's Stoop doesn't use its cooldown when nothing is in reach and tells you why
+- SCPs
+  - Grown SCP-822 peyote are destroyed by shooting them instead of being picked up by the Administrative Department
+  - The Barterer's SCP-2800 errands are for the Scientific Department only
+  - The Barterer only offers SCP-2800 water errands when its table has room, and Blood Work when there's a patient in a Medical bed
+  - SCP-999's Feed prompt only shows while you hold Candy
+  - SCP-504's containment doors open for Medical and Scientific at L1, the same as SCP-2800's
+- Guns
+  - Most SMGs, rifles, LMGs and shotguns have less recoil, and the MP7A2, PP-19 Vityaz and SCORPION EVO 3 have more
+  - Pressing fire while drawing a gun shoots as soon as the draw ends
+  - Gun skin particles and beams hide while you aim down a scope
+  - The M200 Intervention can't take optics, and optics bought for it are refunded
+- HUD
+  - The toolbar hides empty slots and shows all five while the inventory is open or while you swap or drag
+  - Key hints match your keyboard layout and controller
+  - Your ID card shows the Rank your next reward comes at
+  - Quad night vision goggles show the full screen instead of an eyepiece
+  - The Energy Plant's last minute warnings show on the HUD countdown instead of as announcements
+- Quests
+  - Quests behind doors that need clearance are only offered if you have it
+  - Still Breathing is only offered to Chaos Insurgency and Class-D
+  - A quest offered on the spot isn't offered to you again for 15 minutes after you finish it
+  - Tickled Pink tells you to visit SCP-999 while you're hurt
+- After a CI insertion you stay shielded until the site has loaded in and you leave the landing
+- Shop pass descriptions only list what each pass gives right now
+- Both Control Rooms have lidded alarm panels for raising site alarms
+- Lockdowns can't be called during a blackout
+- Only the doctor running a check-up can operate on that patient
+- The authorization tether pauses while the Class-D is in a Research test area
+- The training shield lasts 10 minutes, and respawning or switching teams doesn't renew it
+- Camera lock turns off when you press it during an SCP ability
+- R2 opens the Terminal on controller
+
+## Fixes
+- Detain
+  - Fixed detained players being released through walls and railings
+  - Fixed a detained player and their guard ending up on the surface after the Deep Sea elevator
+- SCPs
+  - Fixed Research tests ending as a breach while the SCP was still in its test area
+  - Fixed SCP-096's Containment Check needing more than one open and reseal of the lid
+  - Fixed the SCP-096 lid blocking players while open
+  - Fixed SCP actors getting fractures and limb wounds
+  - Fixed SCP turns not ending when the SCP falls out of the map
+  - Fixed hitmarkers and kill markers not showing on SCP-049-2 and SCP-1048 clones, explosion kills included
+  - Fixed the SCP-049 article saying Beta-7 carries the Lavender instead of Upsilon-9
+- Gear
+  - Fixed gun skin beams and particles sticking out from the barrel
+  - Fixed Minigun skins missing the receiver and its charm sitting off the gun
+  - Fixed the Security IOTV Heavy Vest facing backwards
+  - Fixed pistol mag pouches facing the wrong way on some belts
+  - Fixed the Electric and Shock Shield cores showing under the shield from behind
+  - Fixed your hair disappearing with some uniforms and helmets
+  - Fixed your classic T-shirt showing over uniform shirts
+  - Fixed disguises copying the target's body shape and size
+  - Fixed Upsilon-9 players losing the Tool Bag after taking an O5, Site Director or TA seat
+  - Fixed night vision staying on when you get a new body
+- Camera
+  - Fixed the cursor staying locked after turning off camera lock in first person
+  - Fixed the camera lock's shoulder view jittering while turning
+  - Fixed the phone thumbstick turning the gun camera while walking
+- Controller
+  - Fixed B not closing the inventory
+  - Fixed Y changing radio channel while the radio wasn't held
+  - Fixed Settings sliders not moving with the stick
+  - Fixed the Locker picking items when you move the selection over them
+  - Fixed a paused Terminal session not showing when you take the Terminal out again
+- NPCs
+  - Fixed NPC Talk prompts going missing
+  - Fixed Merchant name tags drifting with a gun out
+  - Fixed Barry's lines going off screen and not showing on phone
+  - Fixed the Deep Sea Return Suit prompt going missing
+- Quests
+  - Fixed Send in the Clown not being offered after Finders Keepers
+  - Fixed the Subsea Engineer quest going to teams that can't work Deep Sea shifts
+- Fixed the Welcome badge not being given
+- Fixed prompts staying hidden after a team change
+- Fixed steam pipe and Energy Plant deaths showing Unknown on the death screen
+- Fixed getting flung by the overhead lights when getting up from the operating table
+- Fixed the burst pipe Weld camera and seam running into the pipe's bends and other parts
+- Fixed CI insertions stalling while the site loads in
+- Fixed long Title requirements running off the edge in the Locker
+- Fixed the first line of the Warhead incident report being covered
+- Fixed O5 resign and leave notices naming the wrong team
+- Fixed the site alarm banner on phone covering the steps card
+
+## Removals
+- Removed the Fence It, Item Recovery and Smash and Grab quests, the FENCE achievement and its Off the Books title for now
+
 # Fixes & QoL
 Version: 4.1a
 Date: 8 December 2026
