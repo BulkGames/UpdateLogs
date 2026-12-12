@@ -1,4 +1,4 @@
-# Arrests & Fixes
+# Fixes & QoL
 
 Version: 4.1b
 Date: 12 December 2026
