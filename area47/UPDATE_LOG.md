@@ -5,6 +5,9 @@ Date: 12 December 2026
 Image: 86614317491117
 
 ## Additions
+- Map Extension
+  - There's now more ways to leave (or enter...) the facility
+  - You may notice some things have been repositioned.
 - More purchasable options
   - The AS VAL, RPK-74 and M249 SAW at Larry, the MCX Virtus at Karry and the AK-103 at Gary can be bought with Robux, and last until you die
   - Unlock uniform pieces in the Locker with Robux before you reach their rank
