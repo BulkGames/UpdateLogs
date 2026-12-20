@@ -1,3 +1,298 @@
+# Welcome Back Veterans
+
+Version: 4.2
+Date: 20 December 2026
+Image: 118390435376218
+
+## Additions
+
+- Veteran Titles for players of old versions
+  - One each for v1, v1.5, The Heist and Redux, the older the version the cooler the effect
+  - Equip one in the Locker's Title tab and it shows above your department Title
+  - A welcome back card on your first deploy shows your Titles and what came over from your Redux save
+  - Each Title also gives its badge
+- New settings
+  - "Performance mode" turns off shadows, blur, far screens, light beams, mist, other players' gun effects and Title animations
+  - Phones and tablets under 25 FPS switch to Performance mode by themselves
+  - "Depth of field" toggles the blur on what's out of focus
+  - "Interface size" changes the scale size of the UI
+  - "Title animations" toggles veteran title animations
+- Containment Case opening reworked
+  - New reveal effects and sounds
+  - Can't open Cases in your country? Apollyon can now be bought for 2,499 R$
+- Barterer
+  - A red button on the observation floor clears the floating garbage
+  - Three buckets of Squid, Fish and Shrimp to feed it through the hatch
+- Alien Airbreather for ISD in the Locker (15,000 Credits)
+- Scrambler Goggles for Upsilon-9, Xi-13 and Alpha-1 in the Locker (15,000 Credits)
+  - Press N for weaker night vision that hides SCP-096's face, so looking at it won't set it off
+  - They won't save you once SCP-096 is already after you
+- Skins and charms from Redux show a Veteran rarity, from Veteran Common to Veteran Unobtainable
+- Redux event guns are back as Mythical skins for every gun, for players who owned them in Redux
+  - Osiris, Soul Slayer, Frankenstein, Pumpkin Slayer, Peppermint Punisher, Gingerbreaker, Candycane and Glacial Steel
+  - They cover the whole gun, wood and magazine included
+  - Osiris, Soul Slayer, Frankenstein, Pumpkin Slayer and Gingerbreaker glow
+  - Frostbite is back too as the only 3D skin applicable to all guns
+  - Their charms are remodelled and give off a slow sparkle that Reduced flashing turns off
+- Gun stats panel in the Locker
+- UGC heads are now whitelisted based on suggestions
+- Research tests give each crew member a card with the SCP, their role and what to do next
+- SCP actors are told when a test is called on them
+- Deep Sea queue counts down out loud at 30, 20 and 10 seconds
+- Broken scanner gates shock you when you walk through
+- More UI sounds for button hovers, drawers, player cards, requests and refused abilities
+
+## Changes
+
+- Credits, Merits and the Players list moved up into the top bar on PC
+- SCP-096's face on CCTV and the live feed is now a moving pixel mosaic (matches the new head piece in MTF)
+- Quest Complete and Mission Complete notices show for tracked quests too, with what you earned
+- Play as SCP turn length
+  - No limit while nobody is in the queue
+  - 1 in queue: 25 minutes
+  - 2 in queue: 20 minutes
+  - 3+ in queue: 15 minutes
+- Controller
+  - R2 switches menu tabs and the stick changes settings, even while a row/button is selected
+  - Holding the stick or D-pad keeps moving through lists
+  - Locker: A and Y wear, equip and buy
+  - Locker: X unlocks the picked piece for R$, and Zoom moved to L3
+  - Locker: Titles can now be equipped easily
+  - Deploy: the stick and D-pad reach every team
+  - Select opens and closes the Shop
+  - A on CCTV reports the player under your reticle
+  - Temporal Scanner now works on controller
+  - UI holds vibrate once when they finish
+- Phone
+  - Notices show as one short line above the toolbar
+  - Shadows start off on phones and tablets
+  - Turning shadows off on your phone no longer turns them off on PC
+- Loading
+  - Faster loading
+  - The main menu can't be clicked until the loading screen is gone
+  - Less freezing in full servers when you switch between controller and mouse
+- Reduced Motion setting
+  - Starts on if Reduced Motion is on in your Roblox settings, until you change it
+- Gun balancing
+  - More damage: AK-103, AK-74M, AKM, AUG A1, FN SCAR-H, FN HAMR IAR, PP-19 Vityaz, RPK-74, M249 SAW
+  - Less damage: MP5A3, MP5K, MP7A2, MPX, FN P90, SCORPION EVO 3
+  - Less recoil on most SMGs and rifles, and many fire a bit slower
+  - HK33 is more accurate from the hip
+- Guns
+  - Bought and SCP-914 guns take their slot until you die, and your other guns wait in the Locker
+  - Stat bars in gun shops follow the gun you pick
+  - Off-sale gamepass guns show Not owned if you don't have the pass
+- Tasers
+  - Stun 0.7s -> 1.4s
+  - After tasing someone you can't hurt them for about 4 seconds, and nobody else can for 1 second
+  - You can no longer stun undisguised CI
+- Cloak and tools
+  - Taking damage knocks IA and ISD out of cloak
+  - IA and ISD no longer see the tracking dart outline on themselves
+  - Sticky Bomb cooldown no longer resets on respawn
+  - Medibag is held like the Tool Bag, and you can't jump while using it
+- Teams
+  - Deploy shows the clearance each team's ranks give
+  - Deploy button says Team Full when the team is full
+  - Deploying to a full team moves its longest idle player (10+ minutes) to Class-D
+  - Mobile Task Force holds 10 players instead of 8 on a full server
+  - The last 2 Mobile Task Force spots are kept for Upsilon-9 and Xi-13, so Alpha-1 can't fill the whole team
+  - Tapping the team you already picked deploys you
+  - SiD and Administrator rank stripes use the seat's colour
+  - Secretary is now peach
+  - Seat holders on a task force get that task force's guns, with the same prices and unlocks
+  - Seat holders can see and take off their subdepartment's gear, like the Tool Bag, in the Locker's Gear tab
+  - Only Foundation can vote to impeach the TA or SiD
+  - Empty Administrator and SiD offices only open for owners of that seat's pass
+  - Locked doors offer you a gamepass at most once every 5 minutes
+  - Developers and Moderators can't be bounty targets
+  - Close Protection and Detail Lead keep counting while the person you guard stands still
+- AFK
+  - Idle players get an AFK mark
+  - Half XP after 5 minutes idle, none after 10
+  - Shooting and watching CCTV count as activity
+  - Idle players lose their seat
+- Blackouts and alarms
+  - Blackouts turn off SCP-096's feed and screens, SCP-049's chamber lights and the Deep Sea queue board
+  - Lifting a lockdown during a blackout opens its doors
+  - Site reset ends every alarm and lifts lockdowns
+  - Code Purple, Nuclear Hack and Alpha Warheads now fit on the CDCZ screens
+  - Announcements wait until your HUD is back
+  - CI ship's radio relay stays on during blackouts
+- Energy Plant
+  - Thermal plant runs at half speed
+  - E&L who idle for about 2 minutes go off duty, and the plant runs on its own
+  - No sabotage for 5 minutes after a Meltdown or Solidified reset
+  - Sabotaging a turbine, turbine relay, feed pump, pod winch or sector breaker blocks sabotage on all of them for 5 minutes
+  - Steady Heat and Steady Hands count for every E&L at the pod controls, not just one
+  - E&L repair minigames are about 40% more forgiving than CD and CI sabotage
+- Deep Sea
+  - Boarding queue 20s -> 30s
+  - On phone the radio shrinks to a small square you tap to open, and new messages show a preview for 5 seconds
+  - Pipeline weld leaves a thicker gold bead
+  - "Clear the Vent Fans" only goes to crews of 3 or less
+  - Ore swings count anywhere inside the green zone
+  - The waypoint points to the ore before the crate
+- SCPs
+  - Your own face scrambler no longer stops SCP-096 from seeing you
+  - SCP-2800 opens doors on his way
+  - SCP-966's extinguisher goal counts for anyone on the crew
+  - Starve It resets SCP-457's air when the test starts
+  - Camera Shake setting now covers SCP screen shake
+  - Reduced Motion covers the other SCP camera effects, including SCP-2316's pull, SCP-096's kill close-up and SCP-9993's cutscene camera moves
+- Barterer
+  - Vent only spins while garbage is being cleared
+  - Riddles come up twice as often while you hold Riddle Me This
+  - Hatch has a 5 second cooldown
+  - Welding its burst pipes is as forgiving as other E&L repairs
+- Medical
+  - Skipping check-up calls makes the next one wait longer, checking in resets it
+  - Discharging a patient removes the doctor's Test Results for them
+  - You only hear someone swallow medicine up close
+- Quests
+  - A finished quest shows a countdown to its new one
+  - New quest after finishing one: 1 -> 5 minutes
+  - After 12 paid quests in an hour, new ones wait until the hour is up (was 6)
+  - Quests that don't count toward that limit, like Clocked In, still come after 5 minutes
+  - Quests you get by finding something, like Send in the Clown, have a 15 minute cooldown that rejoining doesn't skip
+  - Still Breathing doesn't count if a Foundation player let SCP-096 out of its box
+  - Hack Defence and Long Night can be picked up at any clearance
+  - Unmasked and Mole Hunt only count kills, not detains anymore
+  - Checkpoint and Flagged count arresting a flagged CD, and ISD and IA killing someone within a minute of a gate flagging them
+- Recontaining an SCP
+  - 35 -> 70 XP
+  - SCP-966 pays XP for each one you lead back into the pit
+- Tutorials
+  - Science: the Terminal opens by itself on controller, and Call tells you to go to the Briefing Room first
+  - Locker, Quests and item disposal are blocked during a tutorial
+- Private servers no longer give XP
+- Radios reach nearby players with no relay in range, and relays carry the signal further
+- Music builds up with gunfire nearby, and more when you're shot at or hurt
+- CI harbour entrance boat is quieter
+- Freeform test hypothesis and thesis: 100 -> 250 characters
+- Night vision hides sickness effects
+- Hitmarker shows in the middle of the screen when you hit something with no gun out
+- Letting go of a hold button too early reminds you to hold it
+- Rules are now only in the Main Menu, not the Terminal
+- Warnings older than 7 days no longer pop up when you join
+- Barry wears the new Class-E uniform
+
+## Fixes
+
+- SCPs
+  - Fixed SCPs getting stuck under or outside the map
+  - Fixed SCP-457 freezing for the rest of the server
+  - Fixed SCP-096 being sent back to its chamber mid-chase in some hallways
+  - Fixed SCPs not finding a way through some doorways
+  - Fixed SCPs freezing when the player they chase is sitting, or lying in a Medical Bed or the MRI
+  - Fixed SCP-2316's drowning bodies snapping back instead of drifting
+  - Fixed SCP-2316's pool leaving you frozen with the camera stuck looking down
+  - Fixed SCP-2800 always being found collapsed, or staying down after you brought him a cup
+  - Fixed players being able to push SCP-2800 around, even off the couch while he watches TV
+  - Fixed SCP-2800 standing on the couch instead of sitting down to watch TV
+  - Fixed SCP-2800 getting stuck on the glass table on his way to the cups
+  - Fixed SCP-2800 getting stuck on the couch or the coffee table when he gets up, and standing still instead of walking over to greet you
+  - Fixed SCP-9993 sliding through walls and closed doors, and appearing inside a wall when it comes for you
+  - Fixed SCP-096 going after the researcher who opened the lid after a Don't Look test
+  - Fixed SCP-1048 catching on doors, and its ears floating around your head
+  - Fixed SCP-1048 grabbing your leg the moment you put it down
+  - Fixed SCP-1048 staying on a roof after being carried up there
+  - Fixed SCP-966's pack chasing players too far away
+  - Fixed SCP-2521 not hearing its number written in words
+  - Fixed SCP-999's light switches not going back
+  - Fixed SCP-1762 dragons jumping across the map during a dive
+  - Fixed SCPs ignoring trainees after their training shield ran out
+- SCP actors
+  - Fixed being able to use other SCPs' containment prompts
+  - Fixed the old Peaceful Actor notice showing when you got hit
+  - Fixed SCP-049 spawning under the map, or staying where its actor left it after a turn
+  - Fixed the scramble effect and particles getting in the way during SCP-9993's Acts
+- Detain
+  - Fixed falling into the void when detained on the MRI tray
+  - Fixed a patient detained during an MRI scan leaving the detainer when the scan ends
+  - Fixed detained players ending up on the wrong side of a door, or being let go through a closed one
+  - Fixed re-equipping Detain not picking the player back up
+  - Fixed detained players getting stuck when their detainer opened the Locker
+  - Fixed Authorize not taking over a CD authorized by someone else
+  - Fixed authorized CD getting the Terminate mark when they died outside CDCZ
+- Guns
+  - Fixed CD not being able to change bought guns on the Bench
+  - Fixed the Locker showing a random gun from Karry instead of the one you held, and some bought guns missing
+  - Fixed Gjallarhorn and Ignis effects showing while scoped
+  - Fixed the AKS-74U magazine not coming off when reloading
+  - Fixed Sticky Bombs from SCP-914 showing two previews and going off mid-air
+  - Fixed skins not showing on the Barrett M98B, Remington 700, DVL-10 M2, AUG A1, Glockinator, Purple Deagle, Big Iron, Henry 410 and Makeshift Gun
+  - Fixed charms sinking into the M134 Minigun, Barrett M98B and FN HAMR IAR, and catching on the moving slide of the Beretta M9, PP-19 Vityaz and SPAS-12
+  - Charms on the AS VAL, Benelli M4, DVL-10 M2 and Remington 700 now move with the bolt instead of it passing through them
+- Phone
+  - Fixed the camera turning when your movement thumb slides onto the fire button
+  - Fixed tapping a toolbar slot while walking picking the item up instead of equipping it
+  - Fixed the Jump button skipping the jump cooldown
+  - Fixed being able to sprint with a shield
+  - Fixed the SCP-457 Water Cannon aiming above your finger
+  - Fixed long gamepass descriptions, Barry's lines and Deploy's team descriptions getting cut off
+- CCTV
+  - Fixed CI spotted on CCTV never being confirmed or paid
+  - Fixed CCTV reports on disguised CD paying out
+  - Fixed CCTV clicks landing above the player you clicked
+  - Fixed Cloak, Night vision and other team abilities working while watching CCTV
+- Barterer
+  - Fixed the Barterer screeching on every bash
+  - Fixed Night for the Blob being offered to teams that can't use SCP-999's switch
+  - Fixed the SCP-457 and SCP-2316 pearl hunt pearls not being where the Barterer says
+  - Fixed the task card and its timer staying hidden after you used a Terminal
+  - Fixed curse statuses showing at the wrong size on some devices
+  - Fixed the frame rate dropping across the whole site during Waning Whispers
+- Deep Sea
+  - Fixed players getting trapped under the platform when it lowers
+  - Fixed the Job Site Elevator dropping you outside the map when you stepped off mid-ride
+  - Fixed divers in crews of 4 or 5 getting no breach on the pipeline weld job
+  - Fixed deposit box items being equippable from the Locker
+- Map
+  - Fixed holes and gaps in the floor that dropped players under the map
+  - Fixed missing terrain that let players leave the map
+  - Fixed broken collision on gate levers
+  - Fixed an invisible block in the RS command centre
+  - Fixed loose parts in the SD spawn and E&L
+  - Fixed the emergency exit light staying on during power outages
+  - Fixed the Control Room monitor screens sitting outside their frames
+  - Smoothed out the hill over SCP-096 and SCP-2316
+- Alpha Warheads Chinook
+  - Fixed being able to use guns and tools once boarded
+  - Fixed the camera staying on the Chinook after switching team while boarded
+  - Fixed the Locker staying open if you boarded with it open
+- Blackouts
+  - Fixed CDCZ lockdowns during a blackout keeping CD locked in their cells
+  - Fixed doors repaired during a blackout staying shut until the power came back
+  - Fixed an AFK E&L keeping the Energy Plant on duty until it melted down
+- Quests
+  - Fixed getting the same quest twice
+  - Fixed the Quest Complete notice not showing when a new quest replaced a tracked one
+  - Fixed quest progress bars overlapping the quest name and reward
+- Medical
+  - Fixed a seated medic not being able to stand up with the check-up record open
+- Fixed being able to walk, open the Locker or take out a gun while healing with the Medibag
+  - Fixed check-up patients getting stuck when a condition was treated before the diagnosis was submitted
+  - Fixed lying in the MRI with a gun killing you, it now warns you and leaves you at 10 health
+- Tutorials
+  - Fixed the training card showing up late, or not at all, on your first join
+  - Fixed the Science tutorial getting stuck on calling a test during a CDCZ lockdown
+  - Arresting the Class-D in the Security tutorial after their stun wears off now tells you they aren't stunned
+  - Fixed the daily reward popup opening over other popups and during the tutorial
+- Fixed music sometimes not playing at all
+- Fixed long messages in the Report and Feedback boxes going out of sight, the boxes now scroll and follow what you type
+- Fixed the Terminal's Research page getting stuck
+- Fixed the Terminal screen hiding when you pressed a CDCZ Terminal prompt while it was closing
+- Fixed the alarm banner covering the ID card on PC and console
+- Fixed the ID card's new team chip showing the wrong Rank
+- Fixed gear and shields clipping into the Locker table
+- Fixed Locker and Main Menu tabs making no sound when switched
+- Fixed the can't-chat icon showing on players you can chat with
+- Fixed Lean not switching shoulder while sprinting
+- Fixed falling into the volcano not killing you
+- Fixed placed Wiretaps that couldn't be picked up or shot
+- Fixed the ScD Gloved Closed Labcoat being spelled "Glovved"
+
 # Fixes & QoL
 
 Version: 4.1b
@@ -5,6 +300,7 @@ Date: 12 December 2026
 Image: 86614317491117
 
 ## Additions
+
 - Map Extension
   - There's now more ways to leave (or enter...) the facility
   - You may notice some things have been repositioned.
@@ -26,6 +322,7 @@ Image: 86614317491117
 - Click the Inventory key hint to open your inventory
 
 ## Changes
+
 - Arrests
   - Arresting is a 1 second hold on a Class-D with the Terminate mark instead of a click
   - You have to tase them first and be within 10 studs
@@ -89,6 +386,7 @@ Image: 86614317491117
 - R2 opens the Terminal on controller
 
 ## Fixes
+
 - Detain
   - Fixed detained players being released through walls and railings
   - Fixed a detained player and their guard ending up on the surface after the Deep Sea elevator
@@ -141,14 +439,17 @@ Image: 86614317491117
 - Fixed the site alarm banner on phone covering the steps card
 
 ## Removals
+
 - Removed the Fence It, Item Recovery and Smash and Grab quests, the FENCE achievement and its Off the Books title for now
 
 # Fixes & QoL
+
 Version: 4.1a
 Date: 8 December 2026
 Image: 135170832852989
 
 ## Additions
+
 - Quests
   - Quests are rebuilt for each department, with over 60 new quests
   - Swap a single quest for 3 Merits
@@ -170,6 +471,7 @@ Image: 135170832852989
 - Minigames tell you why they didn't count
 
 ## Changes
+
 - Progression
   - Level is shown as Rank now
   - Medical and E&L unlock at Level 2, MTF at Level 4 and Xi-13 at Level 10
@@ -220,6 +522,7 @@ Image: 135170832852989
 - Sounds use less memory
 
 ## Fixes
+
 - SCPs
   - Fixed SCP-049 getting stuck in chairs
   - Fixed SCP-096 getting stuck inside walls
@@ -264,4 +567,5 @@ Image: 135170832852989
 - Fixed missing spaces in the firearm and shield disabled messages
 
 ## Removals
+
 - Removed a test vest that showed up for every team
